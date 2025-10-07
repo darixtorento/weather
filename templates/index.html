@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Weather App</title>
+    <!-- Link to the external CSS in the static folder with cache busting -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}?v=1">
+</head>
+<body>
+    <h1>Welcome to Weather app</h1>
+    <p>A weather application by WeatherLab.</p>
+
+    <form action="/weather" method="post">
+        <label for="location">Enter city or country:</label><br>
+        <input type="text" id="location" name="location" required><br>
+        <button type="submit">Get Weather</button>
+    </form>
+</body>
+</html>
